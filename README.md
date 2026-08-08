@@ -1,5 +1,5 @@
 # APPLICATION-SECURITY:AUTOMATED-AUTHENTICATION-BYPASS-Brute-Force-.
-How thread actors can capture web traffic and used them to automate scripts and bypass authentication through brute force in web applications that are not well configured.Utilizing capabilities of  linux operating system & windows.
+How thread actors can capture web traffic and used them to automate scripts and bypass authentication through brute force in web applications that are not well configured.Utilizing capabilities of  linux operating system.
 * Vulnerability Category: Broken Authentication (OWASP A01:2021)
 * Target Environment: Port SwiggerWeb Security 
 * Core Tools Used: Burp Proxy, Burp Intruder (Sniper Attack)
